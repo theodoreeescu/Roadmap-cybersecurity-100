@@ -1,0 +1,12 @@
+3. Caesar Cipher Project:
+   * Userul introduce mesajul pe care doreste sa il cripteze
+   * Codul identifica literele mari si mici folosind valorile ASCII (A-Z = 65-90, a-z = 97-122)
+   * Codul transforma fiecare litera intr-un index cuprins intre 0 si 25
+   * Encryptorul aplica formula matematica:
+     E = (ASCII - index prima litera din alfabet + shift) % 26 + index prima litera din alfabet
+   * Operatia modulo 26 permite revenirea la inceputul alfabetului
+   * Codul converteste valorile ASCII rezultate inapoi in caractere
+   * Programul afiseaza mesajul criptat
+
+   Cod:
+   [!] Indisponibil deoarece proiectul a fost realizat pe alt device.

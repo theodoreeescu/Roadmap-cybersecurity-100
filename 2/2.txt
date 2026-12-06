@@ -1,0 +1,5 @@
+Password Strength Project:
+* Userul introduce parola 
+* Codul verifica daca: Exista litere mici, mari, numere, simboluri + verifica lungimea parolei 
+* In functie de ce exista in parola sa aibe acorde un scor de parola (0-3 weak, 3-6 medium, 6-9 strong, 9-13+ very strong) 
+* In functie de scor ofera si un scor verbal precizat in subpunctul anterior

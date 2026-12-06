@@ -1,0 +1,13 @@
+4. XOR Encrypter v1.0:
+- Userul poate cripta si decripta mesaje prin intermediul unui meniu interactiv.
+- Programul foloseste operatorul bitwise XOR (^) pentru criptarea si decriptarea caracterelor cu ajutorul unei chei numerice.
+- Fiecare caracter al mesajului este convertit intr-o valoare numerica folosind static_cast<int>().
+- Criptarea se realizeaza prin aplicarea operatorului XOR intre valoarea numerica a fiecarui caracter si cheia introdusa de utilizator.
+- Valorile criptate sunt convertite in string folosind functia to_string() si sunt separate prin spatii.
+- Decriptarea foloseste stringstream pentru extragerea individuala a valorilor numerice din mesajul criptat.
+- Valorile decriptate sunt convertite inapoi in caractere folosind static_cast<char>().
+- Programul foloseste getline(cin >> ws, ...) pentru citirea mesajelor care contin spatii.
+- Meniul foloseste o bucla while pentru validarea optiunii introduse de utilizator.
+- Functionalitatile de criptare, decriptare si afisare a meniului sunt separate in functii.
+- Algoritmul exploateaza proprietatea reversibila a operatorului XOR: (A ^ B) ^ B = A.
+- Programul are scop educational si nu ofera securitate criptografica pentru protejarea datelor sensibile.

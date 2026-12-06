@@ -1,0 +1,13 @@
+5. HEX Encoder & Decoder Project:
+   * Userul selecteaza operatia dorita (Encode / Decode)
+   * Userul introduce inputul pe care doreste sa il encodeze sau decodeze
+   * Encoderul transforma fiecare caracter in valoarea sa ASCII
+   * Codul converteste valorile ASCII din baza 10 in baza 16 (Hexadecimal)
+   * Programul afiseaza valorile hexadecimale separate prin spatii
+   * Decoderul elimina spatiile din inputul hexadecimal
+   * Codul imparte stringul hexadecimal in perechi de cate doua caractere
+   * Fiecare pereche este convertita din baza 16 in baza 10 folosind stringstream
+   * Codul converteste valorile numerice rezultate inapoi in caractere ASCII
+   * Programul afiseaza mesajul original (decodat)
+
+!! Atentie , hex ul nu este o metoda de criptare folosita in securitatea cibernetica deoarece poate fi decriptat fara cheie !!

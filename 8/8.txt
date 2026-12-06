@@ -1,0 +1,12 @@
+8. CTPT01 IPv4 Subnet Calculator v1.0:
+- Userul poate introduce o adresa IPv4 si o valoare CIDR cuprinsa intre 0 si 32.
+- Programul foloseste un struct Subnet pentru stocarea tuturor datelor si rezultatelor calculelor.
+- Adresele IPv4 sunt stocate in array-uri de cate 4 elemente, fiecare reprezentand un octet.
+- Programul valideaza structura adresei IPv4, numarul octetilor, caracterele introduse si intervalul valorilor (0-255).
+- Programul valideaza valoarea CIDR inainte de efectuarea calculelor.
+- Subnet Mask este generata prin calcularea octetilor completi si a bitilor ramasi.
+- Network Address este calculata folosind operatorul Bitwise AND (&).
+- Wildcard Mask este generata folosind operatorii Bitwise NOT (~) si AND (&).
+- Broadcast Address este calculata folosind operatorul Bitwise OR (|).
+- Numarul bitilor de host este calculat prin scaderea valorii CIDR din 32.
+- Numarul total de adrese este calculat folosind operatorul Bitwise Left Shift

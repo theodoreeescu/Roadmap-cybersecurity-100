@@ -1,0 +1,6 @@
+1. Password Generator Project:
+   * Userul introduce lungimea dorita a parolei
+   * Codul genereaza o parola alcatuita din litere mari, litere mici si numere
+   * Caracterele sunt distribuite intr-o ordine random
+   * Codul permite repetarea literelor mari, literelor mici si numerelor
+   * Programul afiseaza parola generata in functie de lungimea specificata de user

@@ -1,0 +1,13 @@
+10. CTPT01 Permission Manager v1.0:
+   * Userul poate acorda, elimina, verifica si lista permisiunile prin intermediul unui meniu interactiv.
+   * Programul foloseste un struct var pentru stocarea mastilor READ, WRITE, EXECUTE, ADMIN si a permisiunilor curente.
+   * Toate permisiunile utilizatorului sunt stocate intr-o singura variabila de tip unsigned int.
+   * Acordarea permisiunilor se realizeaza folosind operatorul Bitwise OR.
+   * Eliminarea permisiunilor se realizeaza folosind operatorii Bitwise AND si Bitwise NOT.
+   * Verificarea permisiunilor se realizeaza folosind operatorul Bitwise AND pentru izolarea bitilor individuali.
+   * Operatiile de acordare si eliminare a permisiunilor sunt idempotente.
+   * Programul foloseste referinte pentru accesarea si modificarea structurii originale.
+   * Inputul utilizatorului este normalizat folosind functia tolower(), permitand introducerea optiunilor fara diferentiere intre litere mari si mici pentru denumirile ASCII.
+   * Programul valideaza optiunile introduse si gestioneaza esecul citirii datelor, inclusiv EOF.
+   * Datele sunt stocate temporar in memorie si se pierd la inchiderea programului.
+   * Programul simuleaza un sistem de Access Control bazat pe bitmask-uri.

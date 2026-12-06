@@ -1,0 +1,13 @@
+7. LUPIN IPv4 Parser:
+   * Userul introduce adresa IPv4 pe care doreste sa o valideze.
+   * Programul parcurge fiecare caracter al adresei folosind o bucla for.
+   * Codul identifica cifrele folosind isdigit() si le adauga intr-o variabila temporara (temp).
+   * La identificarea unui punct, programul salveaza continutul variabilei temp in array-ul octets[], incrementeaza indexul si goleste variabila temporara.
+   * Programul verifica existenta numarului corect de separatoare si salveaza ultimul octet dupa terminarea buclei.
+   * Codul respinge caracterele care nu sunt cifre sau puncte.
+   * Programul verifica daca fiecare octet contine minimum o cifra si maximum trei cifre.
+   * Codul respinge octetii care incep cu 0 si contin mai mult de o cifra (ex: 01, 002, 025).
+   * Programul converteste fiecare octet din string in int folosind stoi().
+   * Codul verifica daca valoarea numerica a fiecarui octet se incadreaza in intervalul 0-255.
+   * In cazul unei adrese invalide, programul afiseaza mesajul de eroare corespunzator si opreste executia functiei prin return.
+   * Daca toate verificarile sunt trecute, programul afiseaza separat cei patru octeti ai adresei IPv4.
