@@ -1,4 +1,4 @@
-These are my personal project for the cybersecurity roadmap.
+These are my personal projects for the cybersecurity roadmap.
 Projects starting from 0 - to 100
 
            .-=+*#%%####@%##*+-.
