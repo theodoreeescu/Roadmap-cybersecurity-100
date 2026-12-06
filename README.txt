@@ -1,9 +1,5 @@
-Pentru toti cei care vor rasfoi acest stick usb, am o informatie foarte clara de declarat:
-!! Daca vedeti "LUPIN" / "lupin" sau arta ASCII cu un om purtand monoclu cu mustata . Acesta este un fel de SELF-BRANDING al meu!!
-
-Codurile de le cititi in acest stick usb sunt strict facute personal de mine, nimic nu este imprumutat din mediul online.
-
-
+These are my personal project for the cybersecurity roadmap.
+Projects starting from 0 - to 100
 
            .-=+*#%%####@%##*+-.
         .+#@@@@@@@@.  .@*-@@@@@#:
