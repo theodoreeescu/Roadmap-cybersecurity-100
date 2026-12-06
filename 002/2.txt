@@ -1,5 +1,14 @@
-Password Strength Project:
-* Userul introduce parola 
-* Codul verifica daca: Exista litere mici, mari, numere, simboluri + verifica lungimea parolei 
-* In functie de ce exista in parola sa aibe acorde un scor de parola (0-3 weak, 3-6 medium, 6-9 strong, 9-13+ very strong) 
-* In functie de scor ofera si un scor verbal precizat in subpunctul anterior
+2. Password Strength Checker Project:
+- The user enters the password they wish to evaluate.
+- The program checks for uppercase letters, lowercase letters, digits, and special characters.
+- Character classification is performed using functions from the cctype library.
+- The program evaluates the length of the password.
+- A numerical score is assigned based on password length and character diversity.
+- The password is classified according to its score:
+  - 0-3: Weak
+  - 4-6: Medium
+  - 7-9: Strong
+  - 10+: Very Strong
+- The program uses conditional statements to determine the strength category.
+- The program displays both the numerical score and the corresponding strength classification.
+- The project uses a heuristic scoring system and is intended for educational purposes.

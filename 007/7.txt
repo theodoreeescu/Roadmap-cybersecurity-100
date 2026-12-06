@@ -1,13 +1,13 @@
-7. LUPIN IPv4 Parser:
-   * Userul introduce adresa IPv4 pe care doreste sa o valideze.
-   * Programul parcurge fiecare caracter al adresei folosind o bucla for.
-   * Codul identifica cifrele folosind isdigit() si le adauga intr-o variabila temporara (temp).
-   * La identificarea unui punct, programul salveaza continutul variabilei temp in array-ul octets[], incrementeaza indexul si goleste variabila temporara.
-   * Programul verifica existenta numarului corect de separatoare si salveaza ultimul octet dupa terminarea buclei.
-   * Codul respinge caracterele care nu sunt cifre sau puncte.
-   * Programul verifica daca fiecare octet contine minimum o cifra si maximum trei cifre.
-   * Codul respinge octetii care incep cu 0 si contin mai mult de o cifra (ex: 01, 002, 025).
-   * Programul converteste fiecare octet din string in int folosind stoi().
-   * Codul verifica daca valoarea numerica a fiecarui octet se incadreaza in intervalul 0-255.
-   * In cazul unei adrese invalide, programul afiseaza mesajul de eroare corespunzator si opreste executia functiei prin return.
-   * Daca toate verificarile sunt trecute, programul afiseaza separat cei patru octeti ai adresei IPv4.
+7. CTPT01 IPv4 Parser:
+- The user enters the IPv4 address they wish to validate.
+- The program iterates through each character of the address using a for loop.
+- The code identifies digits using isdigit() and appends them to a temporary variable (temp).
+- When a dot is encountered, the program stores the contents of the temporary variable in the octets[] array, increments the index, and clears the temporary variable.
+- The program verifies that the address contains the correct number of separators and stores the final octet after the loop terminates.
+- The code rejects any characters other than digits and dots.
+- The program verifies that each octet contains a minimum of one digit and a maximum of three digits.
+- The code rejects octets containing leading zeros (e.g., 01, 002, 025).
+- The program converts each octet from a string to an int using stoi().
+- The code verifies that the numeric value of each octet falls within the range of 0–255.
+- If an invalid IPv4 address is detected, the program displays the corresponding error message and terminates the function using return.
+- If all validation checks pass, the program displays the four octets of the IPv4 address individually.

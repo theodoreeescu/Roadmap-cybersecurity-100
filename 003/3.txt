@@ -1,12 +1,9 @@
 3. Caesar Cipher Project:
-   * Userul introduce mesajul pe care doreste sa il cripteze
-   * Codul identifica literele mari si mici folosind valorile ASCII (A-Z = 65-90, a-z = 97-122)
-   * Codul transforma fiecare litera intr-un index cuprins intre 0 si 25
-   * Encryptorul aplica formula matematica:
-     E = (ASCII - index prima litera din alfabet + shift) % 26 + index prima litera din alfabet
-   * Operatia modulo 26 permite revenirea la inceputul alfabetului
-   * Codul converteste valorile ASCII rezultate inapoi in caractere
-   * Programul afiseaza mesajul criptat
-
-   Cod:
-   [!] Indisponibil deoarece proiectul a fost realizat pe alt device.
+- The user enters the message they wish to encrypt.
+- The code identifies uppercase and lowercase letters using their ASCII values (A-Z = 65-90, a-z = 97-122).
+- The code converts each letter into an index ranging from 0 to 25.
+- The encryptor applies the following mathematical formula:
+  E = (ASCII - alphabet base ASCII value + shift) % 26 + alphabet base ASCII value
+- The modulo 26 operation allows the calculation to wrap around to the beginning of the alphabet.
+- The code converts the resulting ASCII values back into characters.
+- The program displays the encrypted message.

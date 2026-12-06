@@ -1,0 +1,15 @@
+011. CTPT01 File Integrity Checker v1.0:
+- The user can create a baseline file and verify file integrity through an interactive CLI menu.
+- The program uses ifstream and ofstream to perform file reading and writing operations.
+- Files are processed in binary mode to preserve their exact byte representation.
+- The baseline is created by copying the original file byte by byte.
+- The program uses std::filesystem to prevent accidental overwriting of an existing baseline.
+- File integrity is verified through byte-by-byte comparison between the original file and its baseline.
+- The program detects content modifications and differences in file length.
+- Boolean variables are used to track the status of each read operation.
+- The program handles EOF, I/O errors, and file-opening failures.
+- Input validation and stream error handling are implemented in the interactive menu.
+- The comparison algorithm operates with O(n) time complexity and O(1) auxiliary space complexity.
+- The program terminates the integrity check immediately when a difference is detected.
+- The implementation was tested against multiple test cases, including empty files, modified content, different file lengths, and missing files.
+- The baseline is stored locally and is not protected against external modifications.

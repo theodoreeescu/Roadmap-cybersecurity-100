@@ -1,10 +1,10 @@
 5. CTPT01 Host Inventory Manager v1.0:
-   * Userul poate adauga, lista, elimina si cauta hosturi prin intermediul unui meniu interactiv.
-   * Programul foloseste un struct Host pentru stocarea hostname-ului, adresei IP, sistemului de operare, gateway-ului si statusului online/offline.
-   * Hosturile sunt stocate intr-un array cu o capacitate maxima de 30 de elemente.
-   * Programul foloseste referinte pentru actualizarea numarului de hosturi din inventar.
-   * Eliminarea unui host se realizeaza prin selectarea ID-ului si deplasarea elementelor urmatoare cu o pozitie la stanga.
-   * Codul valideaza ID-ul introdus inainte de eliminarea hostului.
-   * Cautarea dupa hostname sau IP se realizeaza folosind algoritmul Linear Search.
-   * Programul foloseste o variabila booleana pentru verificarea rezultatului cautarii.
-   * Datele sunt stocate temporar in memorie si se pierd la inchiderea programului.
+- The user can add, list, remove, and search for hosts through an interactive menu.
+- The program uses a structure named Host to store the hostname, IP address, operating system, gateway, and online/offline status.
+- Hosts are stored in an array with a maximum capacity of 30 elements.
+- The program uses references to update the number of hosts in the inventory.
+- Host removal is performed by selecting the corresponding ID and shifting subsequent elements one position to the left.
+- The code validates the entered ID before removing the host.
+- Searching by hostname or IP address is performed using the Linear Search algorithm.
+- The program uses a Boolean variable to determine whether a matching host was found.
+- Data is stored temporarily in memory and is lost when the program terminates.

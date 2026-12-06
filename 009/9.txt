@@ -1,13 +1,12 @@
-5. HEX Encoder & Decoder Project:
-   * Userul selecteaza operatia dorita (Encode / Decode)
-   * Userul introduce inputul pe care doreste sa il encodeze sau decodeze
-   * Encoderul transforma fiecare caracter in valoarea sa ASCII
-   * Codul converteste valorile ASCII din baza 10 in baza 16 (Hexadecimal)
-   * Programul afiseaza valorile hexadecimale separate prin spatii
-   * Decoderul elimina spatiile din inputul hexadecimal
-   * Codul imparte stringul hexadecimal in perechi de cate doua caractere
-   * Fiecare pereche este convertita din baza 16 in baza 10 folosind stringstream
-   * Codul converteste valorile numerice rezultate inapoi in caractere ASCII
-   * Programul afiseaza mesajul original (decodat)
-
-!! Atentie , hex ul nu este o metoda de criptare folosita in securitatea cibernetica deoarece poate fi decriptat fara cheie !!
+9. HEX Encoder & Decoder Project:
+- The user selects the desired operation (Encode / Decode).
+- The user enters the input they wish to encode or decode.
+- The encoder converts each character into its corresponding ASCII value.
+- The code converts ASCII values from base 10 (decimal) to base 16 (hexadecimal).
+- The program displays the hexadecimal values separated by spaces.
+- The decoder removes spaces from the hexadecimal input.
+- The code splits the hexadecimal string into pairs of two characters.
+- Each pair is converted from base 16 to base 10 using stringstream.
+- The code converts the resulting numeric values back into ASCII characters.
+- The program displays the original (decoded) message.
+!! Important: Hexadecimal encoding is not an encryption method, as it can be decoded without requiring a cryptographic key. !!
