@@ -1,0 +1,11 @@
+[INFO] System initialized successfully
+[WARNING] High memory usage detected
+[ERROR] Connection refused
+[CRITICAL] Unauthorized access detected
+[UNKNOWN] Unrecognized event
+[INFO] Connection established [TCP]
+[CRITICAL Missing closing bracket
+Invalid log format
+[INFO]    Multiple leading spaces
+
+This is an example of the log file

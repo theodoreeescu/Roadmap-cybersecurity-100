@@ -142,8 +142,8 @@ void removeHost(Host hosts[], int& count) {
         hosts[i] = hosts[i + 1];
     }
     count--;
-    cout << "\n[-] Host eliminat!\n";
-    cout << "[!] Hosturi ramase: " << count << "\n";
+    cout << "\n[-] Host removed!\n";
+    cout << "[!] Remaining hosts: " << count << "\n";
 }
 
 void searchHost(Host hosts[], int count) {

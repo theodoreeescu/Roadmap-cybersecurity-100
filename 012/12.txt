@@ -1,0 +1,12 @@
+12. CTPT01 Log Analyzer v1.1:
+- The user can display security logs and severity statistics through an interactive CLI menu.
+- The program reads log files line by line using std::ifstream and std::getline().
+- Log severity and messages are extracted through character-based parsing.
+- The program validates severity levels and assigns corresponding priorities.
+- A Logstats structure stores counters for INFO, WARNING, ERROR, CRITICAL, and UNKNOWN events.
+- The program detects invalid severity levels and missing closing brackets.
+- Dynamic file paths and std::filesystem are used for file validation.
+- ANSI escape codes provide color-coded terminal output.
+- The implementation uses modular functions and constant references.
+- The program uses explicit std:: qualification without using namespace std;.
+- Log processing operates with O(n) time complexity.
