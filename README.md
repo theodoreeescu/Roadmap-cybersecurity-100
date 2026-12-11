@@ -48,9 +48,9 @@ Each project has its own source files and documentation. Earlier projects are ke
 
 ## 04 / Development Principles
 
-Understand the mechanism. Implement it. Test it. Document it.
+I started this repository to improve my C++ skills and get a better understanding of cybersecurity. Most of these projects are built from scratch, with a focus on learning how things actually work behind the scenes.
 
-These are educational implementations, not production-ready security tools. Security experiments are intended for controlled, authorized environments.
+Everything here is experimental and intended for personal learning and testing in my own lab.
 
 ---
 
