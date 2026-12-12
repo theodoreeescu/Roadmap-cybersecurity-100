@@ -9,3 +9,5 @@
 - Produces statistical reports, including invalid entries and dropped events.
 - Implements filesystem error handling, I/O error detection, and array capacity protection.
 - Uses ANSI escape sequences for a color-coded CLI.
+
+Dev NOTES: Also I added some new stuff to new projects. Arhitecture diagram, for each project from now on
