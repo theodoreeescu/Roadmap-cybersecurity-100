@@ -3,17 +3,18 @@
 `Personal Engineering Roadmap` / `EST. 2026`
 
 ![Language](https://img.shields.io/badge/language-C%2B%2B-30363d?style=flat-square)
-![Projects](https://img.shields.io/badge/projects-13%20%2F%20100-1f6feb?style=flat-square)
+![Projects](https://img.shields.io/badge/projects-14%20%2F%20100-1f6feb?style=flat-square)
 ![Status](https://img.shields.io/badge/status-active-238636?style=flat-square)
 
 A personal collection of cybersecurity and systems programming projects, built from scratch as part of my long-term technical development.
+
 The focus is on understanding how systems work internally, rather than simply using existing tools.
 
 ## 01 / Progress
 
 ```text
-[#######-------------------------------------------] 13%
-013 / 100 projects completed
+[#######-------------------------------------------] 14%
+014 / 100 projects completed
 ```
 
 ## 02 / Project Index
@@ -33,6 +34,7 @@ The focus is on understanding how systems work internally, rather than simply us
 | 011 | [File Integrity Checker](011-file-integrity-checker/) | File Analysis |
 | 012 | [Log Analyzer](012-log-analyzer/) | Defensive Security |
 | 013 | [Brute Force Detector](013-brute-force-detector/) | Threat Detection |
+| 014 | [CSV Asset Importer](014-csv-asset-importer/) | Asset Management |
 
 Each project has its own source files and documentation. Earlier projects are kept as a record of my progress.
 

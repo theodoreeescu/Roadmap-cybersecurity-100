@@ -1,0 +1,18 @@
+hostname,ip,os,type,status
+SERVER-01,192.168.1.10,Ubuntu,Server,Online
+PC-01,192.168.1.20,Windows 10,Workstation,Offline
+ROUTER-01,192.168.1.1,RouterOS,Router,Online
+SERVER-01,192.168.1.10,Ubuntu,Server,Online
+PC-01,192.168.1.20,Windows 11,Workstation,Online
+SERVER-01,192.168.1.99,Ubuntu,Server,Online
+PC-99,192.168.1.20,Windows,Workstation,Online
+BAD-IP,192.168.1.256,Linux,Server,Online
+BAD-ZERO,192.168.01.40,Linux,Server,Online
+BAD-TYPE,192.168.1.41,Linux,Laptop,Online
+BAD-STATUS,192.168.1.42,Linux,Server,Unknown
+   ,192.168.1.43,Linux,Server,Online
+BAD-CSV,192.168.1.44,Linux,Server
+SWITCH-01,192.168.1.50,SwitchOS,Switch,Online
+
+
+The example file used in this project.
