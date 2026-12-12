@@ -6,7 +6,3 @@
 - Detects duplicates and hostname/IP conflicts, and updates existing assets field by field.
 - Tracks processed, imported, updated, duplicate, conflicting, and invalid records.
 - Supports LF and CRLF line endings, filesystem checks, and an interactive ANSI-colored CLI.
-
-## Architecture
-
-![Architecture](architecture/arh_diagram.png)
