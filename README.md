@@ -49,19 +49,8 @@ STATUS: ACTIVE
 - Version Control: Git & GitHub
 - Architecture & Planning: draw.io
 
-## 04 / Development Principles
-
-- Understand the underlying mechanisms.
-- Design before implementation.
-- Write and debug code independently.
-- Validate input and handle edge cases.
-- Test functionality and data integrity.
-- Document completed implementations.
-
 These are educational implementations, not production-ready security tools.
 
 ---
-
-**Understand the mechanism. Implement it. Test it. Document it.**
 
 `CTPT01 // CYBERSECURITY`
