@@ -1,0 +1,10 @@
+192.168.1.1|Suspicious traffic
+10.0.0.15|SSH: failed login!
+172.16.0.22|Brute-force attack
+192.168.1.50|Port scanning
+192.168.0.105|Firewall violation (TCP/443)
+172.16.10.5|Multiple failed logins
+10.0.0.32|Brute-force attack
+
+
+The example file used in this project.

@@ -1,0 +1,1 @@
+This is the arhitecture scheme used in this project.
