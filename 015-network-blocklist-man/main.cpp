@@ -145,7 +145,7 @@ void loadBlocklist( std::vector<BlockedHost>& blocklist, const std::string& file
         blocklist.push_back(host);
         success++;
     }
-    // TODO : I/O ERROR CHECK, IMPLEMENT INDEX FOR INVALID + SUCCES IN CODE, IF THERE EXISTS MORE THAN ONE DELIMITATOR 
+
     int total = success + invalid;
 
     if (blist.bad()) {
@@ -251,7 +251,6 @@ void saveBlocklist(const std::vector<BlockedHost>& blocklist, const std::string&
 }
 
 void addIp(std::vector<BlockedHost>& blocklist) {
-    // TODO : IPV4 ADD, + IPV4 PARSER , AND REASON PARSER (JUST WITH COMMON ERRORS)
     BlockedHost host;
     std::string ip;
     std::string reason;
@@ -288,7 +287,7 @@ void addIp(std::vector<BlockedHost>& blocklist) {
             std::cout << "[!] Invalid Reason!\n";
             continue;
         }
-        // TODO VERIFICAREA DELIMITATORULUI
+
         if (pos != std::string::npos) {
             std::cout << "[!] The character '|' can't be used in reason!\n";
             continue;
