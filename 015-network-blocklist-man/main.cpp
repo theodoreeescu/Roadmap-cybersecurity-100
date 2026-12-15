@@ -21,6 +21,41 @@ bool isBlank(const std::string& value) {
     return true;
 }
 
+std::string Directory() {
+    std::string directory;
+    std::error_code ec;
+    
+    while (true) {
+        std::cout << "[!] Enter filepath: ";
+        if (!getline(std::cin >> std::ws, directory)) {
+            std::cout << "[!] Input error stream!\n";
+            return "0";
+        }
+
+        if (directory == "0") {
+            return "0";
+        }
+        if (!fs::exists(directory, ec)) {
+            if (ec) {
+                std::cout << "[!] Filesystem error: " << ec.message() << "\n";
+                    continue;
+            }
+            std::cout << "[!] File does not exist!\n";
+                continue;
+        }
+        else if (!fs::is_regular_file(directory, ec)) {
+            if (ec) {
+                std::cout << "[!] Filesystem error: " << ec.message() << "\n";
+                continue;
+            }
+            std::cout << "[!] The directory specified is not a regular file!\n";
+            continue;
+        }
+        break;
+    }
+    return directory;
+}
+
 bool ipv4Parser(std::string& ip) {
     std::string octets[4];
     int dots = 0;
@@ -76,7 +111,7 @@ bool ipv4Parser(std::string& ip) {
      return true;
 }
 
-void loadBlocklist( std::vector<BlockedHost>& blocklist, const std::string& filepath = "E:/Projects/015-network-blocklist-man/blocklist.txt") {
+void loadBlocklist( std::vector<BlockedHost>& blocklist, const std::string& filepath) {
     BlockedHost host;
     std::ifstream blist(filepath);
     std::string line;
@@ -404,7 +439,6 @@ void checkIp(const std::vector<BlockedHost>& blocklist) {
 
 void menu(std::vector<BlockedHost>& blocklist) {
 std::string choice;
-
     while (true) {
         std::cout << "\n";
         std::cout << "[1] Add IP\n";
@@ -448,9 +482,15 @@ std::string choice;
 
 int main() {
     std::vector<BlockedHost> blocklist;
+    std::string filepath = Directory();
 
-    loadBlocklist(blocklist);
+    if (filepath == "0") {
+        return 0;
+    }
 
+    loadBlocklist(blocklist, filepath);
+
+    std::cout << "==================== CTPT01 NETWORK BLOCKLIST MANAGER ====================\n";
     menu(blocklist);
 
 } 
