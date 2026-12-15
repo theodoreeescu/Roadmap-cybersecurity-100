@@ -1,4 +1,4 @@
-011. CTPT01 File Integrity Checker v1.0:
+# 011. CTPT01 File Integrity Checker v1.0:
 - The user can create a baseline file and verify file integrity through an interactive CLI menu.
 - The program uses ifstream and ofstream to perform file reading and writing operations.
 - Files are processed in binary mode to preserve their exact byte representation.

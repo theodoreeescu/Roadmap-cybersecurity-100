@@ -1,4 +1,4 @@
-5. CTPT01 Host Inventory Manager v1.0:
+# 5. CTPT01 Host Inventory Manager v1.0:
 - The user can add, list, remove, and search for hosts through an interactive menu.
 - The program uses a structure named Host to store the hostname, IP address, operating system, gateway, and online/offline status.
 - Hosts are stored in an array with a maximum capacity of 30 elements.

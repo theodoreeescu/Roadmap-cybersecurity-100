@@ -1,4 +1,4 @@
-10. CTPT01 Permission Manager v1.0:
+# 10. CTPT01 Permission Manager v1.0:
 - The user can grant, revoke, check, and list permissions through an interactive menu.
 - The program uses a structure named var to store the READ, WRITE, EXECUTE, and ADMIN bitmasks, along with the current permissions.
 - All user permissions are stored in a single unsigned int variable.

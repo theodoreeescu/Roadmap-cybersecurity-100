@@ -1,4 +1,4 @@
-2. Password Strength Checker Project:
+# 2. Password Strength Checker Project:
 - The user enters the password they wish to evaluate.
 - The program checks for uppercase letters, lowercase letters, digits, and special characters.
 - Character classification is performed using functions from the cctype library.

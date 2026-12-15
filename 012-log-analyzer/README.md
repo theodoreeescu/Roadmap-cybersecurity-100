@@ -1,4 +1,4 @@
-12. CTPT01 Log Analyzer v1.1:
+# 12. CTPT01 Log Analyzer v1.1:
 - The user can display security logs and severity statistics through an interactive CLI menu.
 - The program reads log files line by line using std::ifstream and std::getline().
 - Log severity and messages are extracted through character-based parsing.

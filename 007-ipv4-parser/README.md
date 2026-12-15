@@ -1,4 +1,4 @@
-7. CTPT01 IPv4 Parser:
+# 7. CTPT01 IPv4 Parser:
 - The user enters the IPv4 address they wish to validate.
 - The program iterates through each character of the address using a for loop.
 - The code identifies digits using isdigit() and appends them to a temporary variable (temp).

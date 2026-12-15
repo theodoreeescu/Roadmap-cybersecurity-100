@@ -1,4 +1,4 @@
-4. XOR Encrypter v1.0:
+# 4. XOR Encrypter v1.0:
 - The user can encrypt and decrypt messages through an interactive menu.
 - The program uses the bitwise XOR (^) operator to encrypt and decrypt characters using a numeric key.
 - Each character of the message is converted into a numeric value using static_cast<int>().

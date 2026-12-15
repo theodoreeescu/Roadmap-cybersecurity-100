@@ -1,4 +1,4 @@
-3. Caesar Cipher Project:
+# 3. Caesar Cipher Project:
 - The user enters the message they wish to encrypt.
 - The code identifies uppercase and lowercase letters using their ASCII values (A-Z = 65-90, a-z = 97-122).
 - The code converts each letter into an index ranging from 0 to 25.

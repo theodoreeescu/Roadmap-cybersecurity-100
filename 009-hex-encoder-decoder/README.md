@@ -1,4 +1,4 @@
-9. HEX Encoder & Decoder Project:
+# 9. HEX Encoder & Decoder Project:
 - The user selects the desired operation (Encode / Decode).
 - The user enters the input they wish to encode or decode.
 - The encoder converts each character into its corresponding ASCII value.

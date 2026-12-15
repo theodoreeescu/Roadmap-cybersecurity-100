@@ -1,4 +1,4 @@
-6. Affine Cipher Project:
+# 6. Affine Cipher Project:
 - The user selects the desired operation (Encrypt / Decrypt).
 - The user enters the message they wish to encrypt or decrypt.
 - The code identifies uppercase and lowercase letters using their ASCII values (A–Z = 65–90, a–z = 97–122).

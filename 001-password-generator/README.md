@@ -1,4 +1,4 @@
-1. Password Generator Project:
+# 1. Password Generator Project:
 - The user enters the desired password length.
 - The program generates a password consisting of uppercase letters, lowercase letters, and digits.
 - Characters are randomly selected from a predefined character set.
